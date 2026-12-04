@@ -1,0 +1,5 @@
+# Files for the web app
+/app/node_modules
+
+
+# Files for the go backend
